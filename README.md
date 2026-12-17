@@ -4,7 +4,7 @@
 
   <br/>
   <a href="https://www.talha-yaseen.dev/"><img src="https://img.shields.io/badge/Portfolio-0f2942?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/talha-akram-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/talha-yaseen-76-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://github.com/Talha007-create"><img src="https://img.shields.io/badge/GitHub-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
@@ -69,10 +69,10 @@ Application repositories are private. For publicly shareable project details, vi
 
 My GitHub contribution graph reflects my activity where GitHub's visibility settings permit it. Private application source code remains confidential.
 
-<!-- OPTIONAL: After the contribution snake workflow succeeds, replace this comment with the picture block from SETUP.md. -->
+<picture>   <source media="(prefers-color-scheme: dark)"     srcset="https://raw.githubusercontent.com/Talha007-create/Talha007-create/output/snake-dark.svg" />   <source media="(prefers-color-scheme: light)"     srcset="https://raw.githubusercontent.com/Talha007-create/Talha007-create/output/snake.svg" />   <img alt="GitHub contribution snake animation"     src="https://raw.githubusercontent.com/Talha007-create/Talha007-create/output/snake.svg" /> </picture>
 
 ## Connect with me
 
 I'm interested in backend engineering, full-stack development and opportunities to build useful, reliable software with collaborative teams.
 
-**[Portfolio](https://www.talha-yaseen.dev/) · [LinkedIn](https://www.linkedin.com/in/talha-akram-dev/)**
+**[Portfolio](https://www.talha-yaseen.dev/) · [LinkedIn](https://www.linkedin.com/in/talha-yaseen-76-dev/)**
